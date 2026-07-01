@@ -1,0 +1,7 @@
+# Windows 批处理必须是 CRLF，否则双击时 cmd 解析出错会闪退。
+*.bat text eol=crlf
+
+# 其余文本用 LF，二进制不做换行转换。
+*.py text eol=lf
+*.md text
+*.xlsx binary
